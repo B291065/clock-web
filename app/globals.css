@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --background: #06070d;
+  --foreground: #f8fafc;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-noto-thai);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-noto-thai), system-ui, sans-serif;
+}
+
+::selection {
+  background: #7c3aed;
+  color: #fff;
+}
